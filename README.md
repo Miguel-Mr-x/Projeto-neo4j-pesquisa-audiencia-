@@ -3,7 +3,8 @@
 ## Primeiro projeto de modelagem de dados em grafos utilizando o site "Arrows app"!
 
 
-<img width="3703" height="3854" alt="projeto-rating-search" src="https://github.com/user-attachments/assets/26734829-6854-4e5b-9fae-947bbf47a283" />
+<img width="3703" height="3854" alt="projeto-rating-serach(PNG)" src="https://github.com/user-attachments/assets/7a964117-ed7c-4da2-9f92-37e7dd45377e" />
+
 
 Código em Cypher
 
